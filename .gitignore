@@ -1,0 +1,10 @@
+.env
+*.env.local
+.DS_Store
+.vscode/
+*.log
+*.pgpass
+results/*.csv
+.psql_history
+postgres_data/
+*.tmp
